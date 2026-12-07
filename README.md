@@ -69,7 +69,7 @@ Cópia dos três datasets usados no experimento, em um único repositório: `BEW
 | E2EDev | nenhuma declarada no repositório de origem (consultado em 06/12/2026) |
 | E2EGit | CC-BY 4.0 (exige atribuição aos autores) |
 
-Sem licença declarada, o padrão é "todos os direitos reservados". Por isso este repositório deve permanecer **privado** até haver autorização dos autores do BEWT e do E2EDev, ou até que adotem uma licença.
+Os autores do BEWT e do E2EDev não declaram licença, e os autores não foram consultados sobre esta cópia. Ela é mantida para fins de pesquisa e reprodutibilidade, com os links e os commits de origem acima. Os direitos pertencem aos autores originais; se algum deles pedir a remoção, o material correspondente será retirado.
 
 ## Observação de segurança
 
