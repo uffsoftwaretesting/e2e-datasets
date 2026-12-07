@@ -1,0 +1,7 @@
+.metadata/
+*.exe
+.settings/
+.classpath
+.project
+/target/
+/build/
